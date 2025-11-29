@@ -1302,9 +1302,8 @@ dependencies = [
 
 [[package]]
 name = "tree-sitter-nix"
-version = "0.0.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a8d4f8705d377d63242a075331d2d8c1dcc9828fd74aa13d7145185b3d9c004"
+version = "0.3.0"
+source = "git+https://github.com/molybdenumsoftware/tree-sitter-nix?branch=pipe-operators#c00ff805e7071b8c53369172e76c86bad2f55f5f"
 dependencies = [
  "cc",
  "tree-sitter-language",
